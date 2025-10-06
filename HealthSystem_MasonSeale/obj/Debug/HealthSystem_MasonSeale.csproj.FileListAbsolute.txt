@@ -1,0 +1,8 @@
+C:\mason unity\HealthSystem_MasonSeale\HealthSystem_MasonSeale\bin\Debug\HealthSystem_MasonSeale.exe.config
+C:\mason unity\HealthSystem_MasonSeale\HealthSystem_MasonSeale\bin\Debug\HealthSystem_MasonSeale.exe
+C:\mason unity\HealthSystem_MasonSeale\HealthSystem_MasonSeale\bin\Debug\HealthSystem_MasonSeale.pdb
+C:\mason unity\HealthSystem_MasonSeale\HealthSystem_MasonSeale\obj\Debug\HealthSystem_MasonSeale.csproj.AssemblyReference.cache
+C:\mason unity\HealthSystem_MasonSeale\HealthSystem_MasonSeale\obj\Debug\HealthSystem_MasonSeale.csproj.CoreCompileInputs.cache
+C:\mason unity\HealthSystem_MasonSeale\HealthSystem_MasonSeale\obj\Debug\HealthSystem_MasonSeale.exe
+C:\mason unity\HealthSystem_MasonSeale\HealthSystem_MasonSeale\obj\Debug\HealthSystem_MasonSeale.pdb
+C:\mason unity\HealthSystem_MasonSeale\HealthSystem_MasonSeale\obj\Debug\HealthSystem_MasonSeale.exe.config
