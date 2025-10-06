@@ -19,6 +19,11 @@ namespace HealthSystem_MasonSeale
         {
             UnitTestHealthSystem();
             UnitTestXPSystem();
+            health = 100;
+            shield = 100;
+            lives = 3;
+            xp = 0;
+            level = 1;
             ShowHUD();
         }
         static void ShowHUD()
