@@ -25,6 +25,24 @@ namespace HealthSystem_MasonSeale
             xp = 0;
             level = 1;
             ShowHUD();
+            Console.ReadKey();
+            TakeDamage(150);
+            ShowHUD();
+            Console.ReadKey();
+            Heal(100);
+            ShowHUD();
+            Console.ReadKey();
+            RegenerateShield(100);
+            ShowHUD();
+            Console.ReadKey();
+            TakeDamage(300);
+            Revive();
+            ShowHUD();
+            Console.ReadKey();
+            IncreaseXP(200);
+            ShowHUD();
+            Console.ReadKey();
+
         }
         static void ShowHUD()
         {
